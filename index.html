@@ -1,0 +1,117 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Privacy Policy — Clairify</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Lora:ital,wght@0,500;0,600;1,400&family=Public+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+  :root {
+    --bg: #F8F6F2;
+    --surface: #FFFFFF;
+    --border: #E5E0D8;
+    --text: #2E2A26;
+    --muted: #6B6459;
+    --accent: #C1793B;
+  }
+  * { box-sizing: border-box; }
+  body {
+    margin: 0;
+    background: var(--bg);
+    color: var(--text);
+    font-family: 'Public Sans', sans-serif;
+    font-size: 15.5px;
+    line-height: 1.7;
+  }
+  .wrap {
+    max-width: 720px;
+    margin: 0 auto;
+    padding: 56px 24px 100px;
+  }
+  a { color: var(--accent); }
+  .logo {
+    font-family: 'Lora', serif;
+    font-weight: 600;
+    font-size: 22px;
+    margin-bottom: 4px;
+  }
+  .updated { color: var(--muted); font-size: 13.5px; margin-bottom: 40px; }
+  h1 { font-family: 'Lora', serif; font-weight: 600; font-size: 30px; margin: 0 0 6px; }
+  h2 {
+    font-family: 'Lora', serif;
+    font-weight: 600;
+    font-size: 19px;
+    margin: 40px 0 12px;
+  }
+  p { margin: 0 0 14px; }
+  ul { margin: 0 0 14px; padding-left: 22px; }
+  li { margin-bottom: 6px; }
+  .callout {
+    background: var(--surface);
+    border: 1px solid var(--border);
+    border-radius: 10px;
+    padding: 16px 18px;
+    margin: 0 0 28px;
+    font-size: 14.5px;
+  }
+  .back { display: inline-block; margin-bottom: 32px; font-size: 13.5px; color: var(--muted); text-decoration: none; }
+  .back:hover { color: var(--accent); }
+  footer { margin-top: 56px; padding-top: 20px; border-top: 1px solid var(--border); color: var(--muted); font-size: 13px; }
+</style>
+</head>
+<body>
+  <div class="wrap">
+    <div class="logo">Clairify</div>
+    <h1>Privacy Policy</h1>
+    <p class="updated">Last updated: 2026</p>
+
+    <div class="callout">
+      <strong>The short version:</strong> Clairify has no server or account system. Everything you save stays on your own device, in your browser's local storage. The only outside call Clairify makes is to Google's Gemini API — using an API key you provide yourself — to generate explanations, quizzes, and diagrams from text you choose to highlight.
+    </div>
+
+    <h2>What Clairify stores</h2>
+    <p>When you use Clairify, the following is saved locally on your device using Chrome's <code>storage.local</code>, and is never transmitted to us — we don't operate any server that receives it:</p>
+    <ul>
+      <li>Text you highlight and choose to save, along with the AI-generated explanation</li>
+      <li>The title and URL of the page a saved snippet came from</li>
+      <li>Any personal notes you add to a saved item</li>
+      <li>Folder/subject names you create or that get suggested automatically</li>
+      <li>Your preferences (font, complexity level, color theme, accent color)</li>
+      <li>The Gemini API key you enter in Settings</li>
+    </ul>
+    <p>This data is removed if you delete individual saves, use "Delete all saved explanations," or uninstall the extension.</p>
+
+    <h2>What gets sent to Google's Gemini API</h2>
+    <p>When you use Explain, Quiz me, Visualize, the double-Shift quick-ask, or when a save is automatically sorted into a folder, Clairify sends the following directly from your browser to Google's Generative Language API, authenticated with your own API key:</p>
+    <ul>
+      <li>The text you highlighted (or typed into quick-ask)</li>
+      <li>The current page's title and URL, used as context to give a better explanation or a more accurate folder suggestion</li>
+    </ul>
+    <p>This request goes straight from your browser to Google — it does not pass through any Clairify-operated server, because none exists. Google's handling of this data is governed by <a href="https://ai.google.dev/gemini-api/terms" target="_blank" rel="noopener">Google's own terms and privacy policy</a> for the Gemini API, not by us.</p>
+
+    <h2>What Clairify does not do</h2>
+    <ul>
+      <li>No accounts, sign-in, or user profiles</li>
+      <li>No analytics, tracking, or advertising</li>
+      <li>No sale or sharing of your data with third parties, beyond the Gemini API call described above</li>
+      <li>No access to your browsing history — the content script only reads text you explicitly highlight or type</li>
+    </ul>
+
+    <h2>Fonts</h2>
+    <p>Clairify loads typefaces from Google Fonts to render its interface. Like any webpage that uses Google Fonts, this causes your browser to make a request to Google's font servers.</p>
+
+    <h2>Your controls</h2>
+    <p>You can delete any saved item, delete everything at once from Settings, or remove your API key at any time. Uninstalling the extension deletes all locally stored Clairify data from your browser.</p>
+
+    <h2>Changes to this policy</h2>
+    <p>If this policy changes, the "Last updated" date above will change too. Continued use of Clairify after an update means you accept the revised policy.</p>
+
+    <h2>Contact</h2>
+    <p>Questions about this policy? Reach out at <a href="mailto:Clairify88@gmail.com">Clairify88@gmail.com</a>.</p>
+
+    <footer>© 2026 Clairify.</footer>
+  </div>
+</body>
+</html>
